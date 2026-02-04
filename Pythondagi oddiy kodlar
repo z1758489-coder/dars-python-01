@@ -1,0 +1,34 @@
+n = int(input("n ni kiriting "))
+yigindi = 0
+for i in range(1, n + 1 ) :
+    yigindi += i
+    print ( yigindi )
+
+yosh = float(input("yoshingiz"))
+if yosh >= 18 :
+    print ("siz voyaga etgansiz " )
+elif yosh == 13 :    
+    print ( " siz usmirsiz " )
+ 
+else :
+        print (  "siz hali bola siz " )
+
+yigindi = (1,10,23,45)
+natija = 0 
+for son in yigindi :
+    natija += son
+    print ( "javob " , natija )
+print (sum(yigindi))
+
+
+a = float(input("birinchi raqam: "))
+b = float(input("ikkinchi raqam raqam: "))
+
+
+hurd = a if a < b else b
+print("kichkina raqam:", hurd)
+
+
+
+    
+
